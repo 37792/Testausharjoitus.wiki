@@ -16,7 +16,7 @@ Testauksessa tarvittavat palvelimet käyttävät osoitesarjaan `192.168.196.0/24
 
 Verkon IP-osoitteen vaihtamiseen tarvitaan pääkäyttö oikeudet. Painamalla `Change Settings`-painiketta ikkunaan lisätään osa, jossa osoitesarja ja maski voidaan vaihtaa.
 
-![](https://github.com/37792/Testausharjoitus/blob/master/Docs/pictures/Verkkoasetukset.png.png)
+![Kuvassa näkyy IP-osoitteen vaihto](![](https://github.com/37792/Testausharjoitus/blob/master/Docs/pictures/Verkkoasetukset.png.png))
 
 
 
