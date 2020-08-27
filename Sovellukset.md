@@ -17,6 +17,23 @@ OS: Windows_NT x64 10.0.19041
 ```
 Asennushakemisto: `C:\Users\testi\AppData\Local\Programs\Microsoft VS Code`
 
+Laajennusten hakemisto: `C:\Users\testi\.vscode\extensions`
+
+### Laajennukset
+Vakiolaajennusten lisäksi käytössä ovat seuraavat:
+
+1. ToDo Tree 0.0.178
+2. SQL Server 1.9.0
+
 # Testaustyökalut
+HTTP-liikenteen testaamiseen käytetään Postman-sovellusta:
+
+## Postman 7.31.1
+
+Asennushakemisto: `C:\Users\testi\AppData\Local\Postman`
+
+Testausaineistot: `C:\Users\testi\Postman`
 
 # Dokumentoinnin apuvälineet
+
+Kuvaruutukaappausten ottamiseen käytetään ShareX-ohjelmaa.
