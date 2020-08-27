@@ -18,7 +18,8 @@ Verkon IP-osoitteen vaihtamiseen tarvitaan pääkäyttö oikeudet. Painamalla `C
 
 ![Kuvassa näkyy IP-osoitteen vaihto](https://github.com/37792/Testausharjoitus/blob/master/Docs/pictures/Verkkoasetukset.png.png)
 
+## Käyttöjärjestelmä
 
-
+Käyttöjärjestelmänä on Windows 10 Pro 64-bit
 
 
