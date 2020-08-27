@@ -1,0 +1,13 @@
+# Yleinen testausympäristö
+Testausympäristö on virtualisoitu Windows 10 työasema. Virtuaalikoneen asetukset on seuraavassa taulukossa:
+
+| Asetus | Arvo |
+|---|---|
+| VMWare versio | 15.5 |
+| Prosessoriytimien määrä | 2 |
+| Keskusmuisti | 2GB |
+| Levytila | 60GB |
+| Verkot | NAT 192.168.196.0/24 |
+
+
+
